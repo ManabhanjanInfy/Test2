@@ -1,1 +1,1 @@
-Select * from Emp;
+Select * from Emp1;
